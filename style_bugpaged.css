@@ -22,7 +22,7 @@ body {
 	display: inline-block;
 	font-style: italic;
 	font-family: "Arial";
-	border: gray solid 1.5px;
+	border: black 1.5px;
 	background: #000000;
 	border-radius: 4px;
 	padding-left:1px;
