@@ -5,7 +5,7 @@ body {
   image-rendering: crisp-edges;
   background-color: rgba(0, 0, 0, 1);
   
-  color: black;
+  color: gray;
 }
 
 .headtag{
@@ -23,7 +23,7 @@ body {
 	font-style: italic;
 	font-family: "Arial";
 	border: gray solid 1.5px;
-	background: #00000060;
+	background: #000000;
 	border-radius: 4px;
 	padding-left:1px;
 	padding-right:2px;
