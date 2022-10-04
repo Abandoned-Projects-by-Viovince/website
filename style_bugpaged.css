@@ -3,7 +3,7 @@ body {
   font-family: "Arial";
   background-repeat: repeat;
   image-rendering: crisp-edges;
-  background-color: rgba(240, 240, 240, 1);
+  background-color: rgba(0, 0, 0, 0);
   
   color: black;
 }
