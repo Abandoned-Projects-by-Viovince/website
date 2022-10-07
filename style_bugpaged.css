@@ -3,9 +3,9 @@ body {
   font-family: "Arial";
   background-repeat: repeat;
   image-rendering: crisp-edges;
-  background-color: rgba(0, 0, 0);
+  background-color: rgba(255, 255, 255, 0);
   
-  color: black;
+  color: gray;
 }
 
 .headtag{
@@ -14,7 +14,7 @@ body {
   
   padding-left: 9px;
   padding-bottom: 3px;
-  background-color: rgba(0, 5, 0, 0);
+  background-color: rgba(0, 0, 0);
   width: 100%;
 }
 
